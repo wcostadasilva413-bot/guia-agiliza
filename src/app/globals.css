@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #07090f;
+  --bg-surface: #0e1320;
+  --bg-elevated: #151c2e;
+  --text-primary: #f3f6fc;
+  --text-secondary: #9aa6be;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --accent-node: #4f8cff;
+  --accent-glow: rgba(79, 140, 255, 0.24);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: var(--accent-glow);
+  color: var(--text-primary);
+}
